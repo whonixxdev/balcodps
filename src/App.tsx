@@ -8,12 +8,13 @@ import Footer from "./components/layouts/Footer";
 import TextScrollWordReveal from "./components/ui/textHover";
 import Menu from "./menu/page";
 import SpacePage from './space/page'
+import ScrollVelocityWave from "./components/test/Scrollvelocitywave";
 
 
-// const imageModules = import.meta.glob('./assets/gallery/*.jpg', { eager: true });
-// const galleryImages = Object.values(imageModules).map(
-//   (mod) => (mod as { default: string }).default
-// );
+const imageModules = import.meta.glob('./assets/gallery/*.jpg', { eager: true });
+const galleryImages = Object.values(imageModules).map(
+  (mod) => (mod as { default: string }).default
+);
 
 function HomePage() {
   return (
@@ -22,7 +23,7 @@ function HomePage() {
       <ScrollSequence />
       <MenuSection />
 
-      {/* <section className="relative z-30 py-24 bg-[#0b0b0c]">
+      <section className="relative z-30 py-24 bg-[#0b0b0c]">
         <div className="text-center max-w-xl mx-auto mb-12 px-6">
           <span className="text-xs font-mono uppercase tracking-[0.25em] text-neutral-500">
             GALLERY ATMOSPHERE
@@ -38,7 +39,7 @@ function HomePage() {
           parallaxDistance={200}
           waveIntensity={0.05}
         />
-      </section> */}
+      </section>
       <TextScrollWordReveal />
       <Footer/>
     </>
